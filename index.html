@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shiv Photography | Cinematic Visuals</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="container">
+          <nav class="nav">
+            <a href="index.html" class="logo">
+              Shiv Photography
+              <span>Films &amp; Stills</span>
+            </a>
+            <div class="nav-links">
+              <a href="index.html" class="active">Home</a>
+              <a href="video.html">Video</a>
+              <a href="photography.html">Photography</a>
+              <a href="about.html">About</a>
+              <a href="works.html">Projects</a>
+              <a href="contact.html">Connect</a>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero container">
+          <div>
+            <div class="hero-kicker">Cinematic video &amp; photography</div>
+            <h1 class="hero-title">
+              <span>Shiv</span>
+              <span class="accent">Photography</span>
+            </h1>
+            <p class="hero-subtitle">
+              A studio dedicated to crafting moody, cinematic visuals that feel
+              like frames from your favourite film. From weddings and events to
+              brand stories, we design every shot with intention.
+            </p>
+            <div class="hero-actions">
+              <a href="video.html" class="btn-primary">
+                Explore Video Reels
+              </a>
+              <a href="photography.html" class="btn-ghost"> View Photo Stories </a>
+            </div>
+            <div class="hero-meta">
+              <span>Video &amp; Photo Agency</span>
+              <span>Based in India</span>
+              <span>Available for travel</span>
+            </div>
+          </div>
+
+          <div class="hero-visual"></div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">What we create</div>
+                <h2 class="section-title">Visuals with a cinematic soul</h2>
+              </div>
+              <p class="section-description">
+                We blend storytelling, lighting and sound design to build
+                complete experiences — not just pretty frames. Every project is
+                treated like a short film with its own mood and rhythm.
+              </p>
+            </div>
+
+            <div class="grid">
+              <div class="card">
+                <h3>Video Direction &amp; Editing</h3>
+                <p class="muted">
+                  Music-synced cuts, slow motion, handheld energy or locked tripod
+                  frames — we design the edit around your story and emotion.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Wedding Films</span>
+                  <span class="tag">Events</span>
+                  <span class="tag">Brand Reels</span>
+                </div>
+              </div>
+              <div class="card">
+                <h3>Photography</h3>
+                <p class="muted">
+                  Clean compositions, rich contrast and true-to-mood colour
+                  grading for portraits, weddings, fashion and social campaigns.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Portraits</span>
+                  <span class="tag">Lifestyle</span>
+                  <span class="tag">Product</span>
+                </div>
+              </div>
+              <div class="card">
+                <h3>End-to-end production</h3>
+                <p class="muted">
+                  From pre-production planning to final delivery, we handle
+                  everything — so you can stay present in your moment.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Planning</span>
+                  <span class="tag">Shoot</span>
+                  <span class="tag">Post</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          &copy; <span id="year"></span> Shiv Photography · All rights reserved.
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+  </html>
+

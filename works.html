@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selected Projects | Shiv Photography</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="container">
+          <nav class="nav">
+            <a href="index.html" class="logo">
+              Shiv Photography
+              <span>Films &amp; Stills</span>
+            </a>
+            <div class="nav-links">
+              <a href="index.html">Home</a>
+              <a href="video.html">Video</a>
+              <a href="photography.html">Photography</a>
+              <a href="about.html">About</a>
+              <a href="works.html" class="active">Projects</a>
+              <a href="contact.html">Connect</a>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Selected work</div>
+                <h1 class="section-title">Previous projects</h1>
+              </div>
+              <p class="section-description">
+                A snapshot of our favourite shoots and edits. Update these cards
+                with your real client names, locations and links.
+              </p>
+            </div>
+
+            <div class="grid">
+              <div class="card">
+                <h3>Wedding Film · Name / Couple</h3>
+                <p class="muted">
+                  Cinematic wedding highlight filmed in [City]. Golden hour
+                  portraits, dance-floor energy and intimate vows.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Wedding</span>
+                  <span class="tag">Highlight Film</span>
+                  <span class="tag">Cinematic Edit</span>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>College Fest Aftermovie · Event Name</h3>
+                <p class="muted">
+                  High-energy aftermovie covering performances, crowd reactions
+                  and behind-the-scenes moments.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Event</span>
+                  <span class="tag">Aftermovie</span>
+                  <span class="tag">Social Cutdowns</span>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Brand Reel · Brand / Product</h3>
+                <p class="muted">
+                  Vertical Instagram reel showing off the product with smooth
+                  camera movement and bold lighting.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Brand</span>
+                  <span class="tag">Reel</span>
+                  <span class="tag">Product Visuals</span>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Portrait Session · Person / Artist</h3>
+                <p class="muted">
+                  Styled portrait session with a mix of natural light and moody
+                  artificial lighting.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Portrait</span>
+                  <span class="tag">Editorial</span>
+                  <span class="tag">Colour Grade</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          &copy; <span id="year"></span> Shiv Photography · All rights reserved.
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+  </html>
+

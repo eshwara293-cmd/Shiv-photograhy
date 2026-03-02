@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connect | Shiv Photography</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="container">
+          <nav class="nav">
+            <a href="index.html" class="logo">
+              Shiv Photography
+              <span>Films &amp; Stills</span>
+            </a>
+            <div class="nav-links">
+              <a href="index.html">Home</a>
+              <a href="video.html">Video</a>
+              <a href="photography.html">Photography</a>
+              <a href="about.html">About</a>
+              <a href="works.html">Projects</a>
+              <a href="contact.html" class="active">Connect</a>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Connect</div>
+                <h1 class="section-title">Let’s plan your next shoot</h1>
+              </div>
+              <p class="section-description">
+                Share a few details about your project and the dates you have in
+                mind. We’ll respond with concepts and availability.
+              </p>
+            </div>
+
+            <div class="split">
+              <div>
+                <div class="card">
+                  <h2 style="margin-bottom: 0.75rem">Direct contact</h2>
+                  <ul class="contact-list">
+                    <li class="contact-item">
+                      <span class="contact-label">Instagram</span>
+                      <span class="contact-value">
+                        <a
+                          href="https://instagram.com/eshwar_4_"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          @eshwar_4_
+                        </a>
+                      </span>
+                    </li>
+                    <li class="contact-item">
+                      <span class="contact-label">Email</span>
+                      <span class="contact-value">
+                        <a href="mailto:l0351046@gmail.com">l0351046@gmail.com</a>
+                      </span>
+                    </li>
+                    <li class="contact-item">
+                      <span class="contact-label">Mobile</span>
+                      <span class="contact-value">
+                        <a href="tel:+919606948064">+91 96069 48064</a>
+                      </span>
+                    </li>
+                  </ul>
+                  <p class="muted" style="margin-top: 1.5rem">
+                    Prefer WhatsApp or Instagram DMs? Drop a message anytime with
+                    your name, date, city and what you’re looking for.
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <div class="card">
+                  <h2 style="margin-bottom: 0.75rem">Quick enquiry (sample)</h2>
+                  <p class="muted" style="margin-bottom: 1rem">
+                    This is a simple form layout. If you host this online with a
+                    backend or form service, you can connect it to actually send
+                    messages.
+                  </p>
+                  <form
+                    class="muted"
+                    onsubmit="event.preventDefault(); alert('This is a static demo form. Connect it to a backend or service to receive messages.');"
+                  >
+                    <div style="display: grid; gap: 0.75rem">
+                      <div>
+                        <label
+                          for="name"
+                          class="contact-label"
+                          style="display: block; margin-bottom: 0.25rem"
+                          >Name</label
+                        >
+                        <input
+                          id="name"
+                          type="text"
+                          required
+                          style="
+                            width: 100%;
+                            padding: 0.6rem 0.8rem;
+                            border-radius: 999px;
+                            border: 1px solid rgba(255, 255, 255, 0.2);
+                            background: rgba(0, 0, 0, 0.4);
+                            color: #f5f5f5;
+                            outline: none;
+                          "
+                        />
+                      </div>
+                      <div>
+                        <label
+                          for="project"
+                          class="contact-label"
+                          style="display: block; margin-bottom: 0.25rem"
+                          >Project type</label
+                        >
+                        <input
+                          id="project"
+                          type="text"
+                          placeholder="Wedding, pre-wedding, event, brand, etc."
+                          style="
+                            width: 100%;
+                            padding: 0.6rem 0.8rem;
+                            border-radius: 999px;
+                            border: 1px solid rgba(255, 255, 255, 0.2);
+                            background: rgba(0, 0, 0, 0.4);
+                            color: #f5f5f5;
+                            outline: none;
+                          "
+                        />
+                      </div>
+                      <div>
+                        <label
+                          for="message"
+                          class="contact-label"
+                          style="display: block; margin-bottom: 0.25rem"
+                          >Message</label
+                        >
+                        <textarea
+                          id="message"
+                          rows="4"
+                          style="
+                            width: 100%;
+                            padding: 0.7rem 0.8rem;
+                            border-radius: 16px;
+                            border: 1px solid rgba(255, 255, 255, 0.2);
+                            background: rgba(0, 0, 0, 0.4);
+                            color: #f5f5f5;
+                            resize: vertical;
+                            outline: none;
+                          "
+                        ></textarea>
+                      </div>
+                      <div>
+                        <button type="submit" class="btn-primary">
+                          Send enquiry
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          &copy; <span id="year"></span> Shiv Photography · All rights reserved.
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+  </html>
+

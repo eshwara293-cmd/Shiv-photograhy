@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Showreel | Shiv Photography</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="container">
+          <nav class="nav">
+            <a href="index.html" class="logo">
+              Shiv Photography
+              <span>Films &amp; Stills</span>
+            </a>
+            <div class="nav-links">
+              <a href="index.html">Home</a>
+              <a href="video.html" class="active">Video</a>
+              <a href="photography.html">Photography</a>
+              <a href="about.html">About</a>
+              <a href="works.html">Projects</a>
+              <a href="contact.html">Connect</a>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Video portfolio</div>
+                <h1 class="section-title">Stories in motion</h1>
+              </div>
+              <p class="section-description">
+                A selection of reels, wedding films and cinematic edits. Replace
+                these embeds with your own YouTube / Instagram / Vimeo links.
+              </p>
+            </div>
+
+            <div class="grid">
+              <div class="card">
+                <h3>Wedding highlight film</h3>
+                <p class="muted">
+                  Emotional, music-driven edit capturing the key moments, details
+                  and energy of the day.
+                </p>
+                <div style="margin-top: 1rem">
+                  <!-- Replace src with your real video URL or embed -->
+                  <video
+                    controls
+                    style="width: 100%; border-radius: 12px; outline: none"
+                  >
+                    <source src="your-wedding-film.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Event aftermovie</h3>
+                <p class="muted">
+                  Fast-paced edit mixing crowd shots, stage lights and close-up
+                  details for a festival / college event.
+                </p>
+                <div style="margin-top: 1rem">
+                  <video
+                    controls
+                    style="width: 100%; border-radius: 12px; outline: none"
+                  >
+                    <source src="your-event-film.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Brand / Instagram reel</h3>
+                <p class="muted">
+                  Vertical reel cut to the beat for fashion, food or product
+                  brands — perfect for Instagram.
+                </p>
+                <div style="margin-top: 1rem">
+                  <!-- Example of how you could embed an Instagram reel link -->
+                  <p class="muted">
+                    Add your reel link here:
+                    <br />
+                    <strong>instagram.com/reel/your-reel-id</strong>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          &copy; <span id="year"></span> Shiv Photography · All rights reserved.
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+  </html>
+

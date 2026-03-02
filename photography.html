@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photography Portfolio | Shiv Photography</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="container">
+          <nav class="nav">
+            <a href="index.html" class="logo">
+              Shiv Photography
+              <span>Films &amp; Stills</span>
+            </a>
+            <div class="nav-links">
+              <a href="index.html">Home</a>
+              <a href="video.html">Video</a>
+              <a href="photography.html" class="active">Photography</a>
+              <a href="about.html">About</a>
+              <a href="works.html">Projects</a>
+              <a href="contact.html">Connect</a>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Photo stories</div>
+                <h1 class="section-title">Frames that feel like cinema</h1>
+              </div>
+              <p class="section-description">
+                Replace these placeholders with your own best work. You can add
+                your real images into this folder and update the file names.
+              </p>
+            </div>
+
+            <div class="grid">
+              <div
+                class="thumb"
+                style="
+                  background-image: linear-gradient(
+                      to bottom,
+                      rgba(0, 0, 0, 0.25),
+                      rgba(0, 0, 0, 0.85)
+                    ),
+                    url('assets/photo1.jpg');
+                "
+              >
+                <div class="thumb-label">Wedding portraits</div>
+              </div>
+
+              <div
+                class="thumb"
+                style="
+                  background-image: linear-gradient(
+                      to bottom,
+                      rgba(0, 0, 0, 0.25),
+                      rgba(0, 0, 0, 0.85)
+                    ),
+                    url('assets/photo2.jpg');
+                "
+              >
+                <div class="thumb-label">Candid moments</div>
+              </div>
+
+              <div
+                class="thumb"
+                style="
+                  background-image: linear-gradient(
+                      to bottom,
+                      rgba(0, 0, 0, 0.25),
+                      rgba(0, 0, 0, 0.85)
+                    ),
+                    url('assets/photo3.jpg');
+                "
+              >
+                <div class="thumb-label">Couple sessions</div>
+              </div>
+
+              <div
+                class="thumb"
+                style="
+                  background-image: linear-gradient(
+                      to bottom,
+                      rgba(0, 0, 0, 0.25),
+                      rgba(0, 0, 0, 0.85)
+                    ),
+                    url('assets/photo4.jpg');
+                "
+              >
+                <div class="thumb-label">Fashion / editorial</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          &copy; <span id="year"></span> Shiv Photography · All rights reserved.
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+  </html>
+

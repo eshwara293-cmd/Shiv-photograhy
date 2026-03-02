@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Shiv Photography</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="container">
+          <nav class="nav">
+            <a href="index.html" class="logo">
+              Shiv Photography
+              <span>Films &amp; Stills</span>
+            </a>
+            <div class="nav-links">
+              <a href="index.html">Home</a>
+              <a href="video.html">Video</a>
+              <a href="photography.html">Photography</a>
+              <a href="about.html" class="active">About</a>
+              <a href="works.html">Projects</a>
+              <a href="contact.html">Connect</a>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">About the agency</div>
+                <h1 class="section-title">The idea behind shiv</h1>
+              </div>
+              <p class="section-description">
+                A compact, detail-obsessed team focused on creating cinematic
+                visuals that still feel honest and real.
+              </p>
+            </div>
+
+            <div class="split">
+              <div>
+                <div class="card">
+                  <h2 style="margin-bottom: 0.75rem">Who we are</h2>
+                  <p class="muted">
+                    Shiv Photography is a video and photography agency built around
+                    a simple belief: every person and every brand has a story that
+                    deserves to look like cinema. We mix clean framing, bold
+                    contrast and carefully chosen music to turn real life moments
+                    into something that feels crafted.
+                  </p>
+                  <p class="muted" style="margin-top: 1rem">
+                    From intimate weddings and pre-wedding shoots to college
+                    fests, brand promos and social media content — we treat each
+                    project as a fresh film with its own colour palette and
+                    energy.
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <div class="card">
+                  <h2 style="margin-bottom: 0.75rem">How we work</h2>
+                  <ul class="muted" style="list-style: none; padding-left: 0">
+                    <li style="margin-bottom: 0.6rem">
+                      <strong>Listen first</strong> – understanding your story,
+                      vibe and references before we touch the camera.
+                    </li>
+                    <li style="margin-bottom: 0.6rem">
+                      <strong>Plan the mood</strong> – picking locations, time of
+                      day and lighting to match the feeling you want.
+                    </li>
+                    <li style="margin-bottom: 0.6rem">
+                      <strong>Shoot with intention</strong> – we don’t spam shots;
+                      we compose each frame for a clean, cinematic look.
+                    </li>
+                    <li>
+                      <strong>Cinematic post production</strong> – colour grading,
+                      music, sound design and edits that keep everything
+                      cohesive.
+                    </li>
+                  </ul>
+
+                  <div class="tag-row">
+                    <span class="tag">Cinematic</span>
+                    <span class="tag">Clean</span>
+                    <span class="tag">Story-first</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          &copy; <span id="year"></span> Shiv Photography · All rights reserved.
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+  </html>
+
